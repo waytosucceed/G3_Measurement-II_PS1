@@ -1,0 +1,166 @@
+{
+  "heading": "G3_Measurement Of Objects Using Centimetre Ruler",
+  "topics": [
+    {
+        "heading": "Measurement Of Objects Using Centimetre Ruler",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Jasmine placed a small spoon on the broken ruler.<br><img width='40%' src='./assests/images/question/1.png'><br>What is the length of the spoon?"],
+    "options": [
+      { "text": "3 cm" },
+      { "text": "4 cm" },
+      { "text": "5 cm" },
+      { "text": "7 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Finn measured a glue stick using the ruler.<br><img width='40%' src='./assests/images/question/3.png'><br>What is the length of the glue stick?"],
+    "options": [
+      { "text": "3 cm" },
+      { "text": "4 cm" },
+      { "text": "5 cm" },
+      { "text": "9 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Jasmine measured a keychain.<br><img width='40%' src='./assests/images/question/5.png'><br>What is the length of the keychain?"],
+    "options": [
+      { "text": "4 cm" },
+      { "text": "5 cm" },
+      { "text": "6 cm" },
+      { "text": "11 cm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Finn measured a paintbrush using the broken ruler.<br><img width='50%' src='./assests/images/question/7.png'><br>Length = ______ cm - ______ cm = ______ cm<br>Fill in the blank boxes to find the length of the paintbrush."],
+    "input": ["","",""],
+    "answer": ["13","7","6"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["Jasmine measured a small photo frame.<br><img width='40%' src='./assests/images/question/9.png'><br>Length = ______ cm - ______ cm = ______ cm<br>Fill in the blank boxes to find the length of the photo frame."],
+    "input": ["","",""],
+    "answer": ["11","5","6"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["Finn measured a chalk piece.<br><img width='40%' src='./assests/images/question/11.png'><br>Length = ______ cm - ______ cm = ______ cm<br>Fill in the blank boxes to find the length of the chalk piece."],
+    "input": ["","",""],
+    "answer": ["12","8","4"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["Jasmine measured the length of a spoon, a crayon, and a small toy car using the ruler.<br>Arrange the objects from shortest length to longest length."],
+    "options": [
+      { "text": "Crayon, Spoon, Toy Car" },
+      { "text": "Spoon, Crayon, Toy Car" },
+      { "text": "Toy Car, Spoon, Crayon" },
+      { "text": "Spoon, Toy Car, Crayon" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["Finn measured three items: a paintbrush, a keychain, and a chalk piece.<br>Arrange the objects from longest length to shortest length."],
+    "options": [
+      { "text": "Paintbrush, Chalk, Keychain" },
+      { "text": "Paintbrush, Keychain, Chalk" },
+      { "text": "Chalk, Paintbrush, Keychain" },
+      { "text": "Keychain, Paintbrush, Chalk" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["Jasmine and Finn measured a matchstick, a pen, and some toy blocks.<br>Arrange the objects from shortest length to longest length."],
+    "options": [
+      { "text": "Pen, Matchstick, Toy Blocks" },
+      { "text": "Toy Blocks, Matchstick, Pen" },
+      { "text": "Matchstick, Toy Blocks, Pen" },
+      { "text": "Toy Blocks, Pen, Matchstick" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["Jasmine measured a marker and a ruler.<br>Which statement about their lengths is correct?"],
+    "options": [
+      { "text": "The marker is longer by 3 cm." },
+      { "text": "The ruler is longer by 3 cm." },
+      { "text": "The marker is longer by 6 cm." },
+      { "text": "The ruler is longer by 6 cm." }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["Finn measured a book and a marker using the ruler.<br>Which statement about their lengths is correct?"],
+    "options": [
+      { "text": "The book is longer by 3 cm." },
+      { "text": "The marker is longer by 3 cm." },
+      { "text": "The book is longer by 5 cm." },
+      { "text": "The marker is longer by 5 cm." }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["Finn measured a leaf and a chalk piece.<br>Which statement about their lengths is correct?"],
+    "options": [
+      { "text": "The leaf is shorter by 2 cm." },
+      { "text": "The chalk is shorter by 2 cm." },
+      { "text": "The leaf is shorter by 5 cm." },
+      { "text": "The chalk is shorter by 5 cm." }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["Jasmine placed a paintbrush on the broken ruler.<br>The paintbrush starts at 4 cm on the ruler and ends at 13 cm.<br>What is the length of the paintbrush?"],
+    "options": [
+      { "text": "4 cm" },
+      { "text": "8 cm" },
+      { "text": "9 cm" },
+      { "text": "13 cm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Finn measured a small notebook using a ruler that does not start at 0.<br>The notebook starts at 6 cm and ends at 15 cm.<br>What is the length of the notebook?"],
+    "options": [
+      { "text": "15 cm" },
+      { "text": "6 cm" },
+      { "text": "8 cm" },
+      { "text": "9 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["Jasmine measured a colour pencil on a ruler with faded numbers.<br>The pencil starts at 10 cm and ends at 16 cm.<br>What is the length of the pencil?"],
+    "options": [
+      { "text": "4 cm" },
+      { "text": "5 cm" },
+      { "text": "6 cm" },
+      { "text": "16 cm" }
+    ],
+    "answer": 2
+  }
+]
+      }
+  ]
+}
